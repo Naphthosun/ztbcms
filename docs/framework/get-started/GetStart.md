@@ -27,7 +27,7 @@ php think ztbcms:install
 ```bash
 cd ..
 make serve
-# 等价于：php -S 127.0.0.1:8081 -t ./tp6/public/
+# 也可以直接运行 php -S 127.0.0.1:8081 -t ./tp6/public/ ./tp6/public/router.php
 ```
 
 启动后访问 `http://localhost:8081/`（后台登录入口为 `http://localhost:8081/admin/login/index`）。
